@@ -1,0 +1,500 @@
+==========================================
+      LAB 5 - STACK AND QUEUE PROGRAM
+==========================================
+The stack and the queue can each hold 5 values.
+
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 1
+
+--- STACK: PUSH ---
+Enter value to push: 10
+The stack now holds 1 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 1
+
+--- STACK: PUSH ---
+Enter value to push: 20
+The stack now holds 2 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 1
+
+--- STACK: PUSH ---
+Enter value to push: 45
+The stack now holds 3 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 1
+
+--- STACK: PUSH ---
+Enter value to push: 32
+The stack now holds 4 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 1
+
+--- STACK: PUSH ---
+Enter value to push: 15
+The stack now holds 5 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 4
+
+--- STACK: CHECK EMPTY ---
+Is the stack empty? false
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 5
+
+--- STACK: CHECK FULL ---
+Is the stack full? true
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 6
+
+--- STACK: DISPLAY ---
+Stack (bottom -> top): 10, 20, 45, 32, 15
+Press Enter to return to the menu...
+
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 1 
+
+--- STACK: PUSH ---
+Enter value to push: 10
+Stack Overflow: cannot push 10
+The stack now holds 5 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 2
+
+--- STACK: POP ---
+Removed value: 15
+The stack now holds 4 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 2
+
+--- STACK: POP ---
+Removed value: 32
+The stack now holds 3 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 2
+
+--- STACK: POP ---
+Removed value: 45
+The stack now holds 2 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 2
+
+--- STACK: POP ---
+Removed value: 20
+The stack now holds 1 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 2
+
+--- STACK: POP ---
+Removed value: 10
+The stack now holds 0 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 2
+
+--- STACK: POP ---
+Stack Underflow: stack is empty, cannot pop
+The stack now holds 0 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 6
+
+--- STACK: DISPLAY ---
+Stack: [empty]
+Press Enter to return to the menu...
+
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 7
+
+--- QUEUE: ENQUEUE ---
+Enter value to enqueue: 10
+The queue now holds 1 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 7
+
+--- QUEUE: ENQUEUE ---
+Enter value to enqueue: 20 
+The queue now holds 2 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 7
+
+--- QUEUE: ENQUEUE ---
+Enter value to enqueue: 45
+The queue now holds 3 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 7
+
+--- QUEUE: ENQUEUE ---
+Enter value to enqueue: 15
+The queue now holds 4 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 7
+
+--- QUEUE: ENQUEUE ---
+Enter value to enqueue: 100
+The queue now holds 5 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 10
+
+--- QUEUE: CHECK EMPTY ---
+Is the queue empty? false
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 11
+
+--- QUEUE: CHECK FULL ---
+Is the queue full? true
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 12
+
+--- QUEUE: DISPLAY ---
+Queue (front -> rear): 10, 20, 45, 15, 100
+Press Enter to return to the menu...
+
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 7
+
+--- QUEUE: ENQUEUE ---
+Enter value to enqueue: 200
+Queue Overflow: cannot enqueue 200
+The queue now holds 5 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 8
+
+--- QUEUE: DEQUEUE ---
+Removed value: 10
+The queue now holds 4 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 8
+
+--- QUEUE: DEQUEUE ---
+Removed value: 20
+The queue now holds 3 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 8
+
+--- QUEUE: DEQUEUE ---
+Removed value: 45
+The queue now holds 2 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 8
+
+--- QUEUE: DEQUEUE ---
+Removed value: 15
+The queue now holds 1 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 8
+
+--- QUEUE: DEQUEUE ---
+Removed value: 100
+The queue now holds 0 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 8
+
+--- QUEUE: DEQUEUE ---
+Queue Underflow: queue is empty, cannot dequeue
+The queue now holds 0 of 5 values.
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 12
+
+--- QUEUE: DISPLAY ---
+Queue: [empty]
+Press Enter to return to the menu...
+
+==========================================
+STACK (LIFO)            QUEUE (FIFO)
+ 1. Push                 7. Enqueue
+ 2. Pop                  8. Dequeue
+ 3. Peek                 9. Peek
+ 4. Is empty?           10. Is empty?
+ 5. Is full?            11. Is full?
+ 6. Display             12. Display
+ 0. Exit
+==========================================
+Enter your choice: 0
+
+Program ended. Goodbye!
